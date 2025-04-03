@@ -1,0 +1,9 @@
+node_modules
+dist
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.ico

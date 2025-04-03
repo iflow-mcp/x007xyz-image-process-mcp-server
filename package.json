@@ -1,0 +1,33 @@
+{
+  "name": "image-process-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "image-process-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "image",
+    "processing",
+    "sharp"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "MCP服务器用于图片处理",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.8.0",
+    "sharp": "^0.33.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/sharp": "^0.31.1",
+    "typescript": "^5.3.3"
+  }
+}
